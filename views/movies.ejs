@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title><%= title %></title>
+</head>
+<body>
+  <h1><%= title %></h1>
+
+  <% if (movies.length === 0) { %>
+    <p>No movies yet!</p>
+  <% } else { %>
+
+    <%# Loop through every movie and show its details %>
+    <% movies.forEach(function(movie) { %>
+      <div>
+        <h3><%= movie.title %></h3>
+        <p>Director: <%= movie.director %></p>
+        <p>Year: <%= movie.year %></p>
+        <p>Genre: <%= movie.genre %></p>
+        <p>Rating: <%= movie.rating %></p>
+        <p><%= movie.finished ? 'Watched' : 'Not watched yet' %></p>
+        <a href="/movies/edit/<%= movie._id %>">Edit</a>
+        <form action="/movies/delete/<%= movie._id %>" method="POST" style="display:inline"
+      onsubmit="return confirm('Are you sure you want to delete <%= movie.title %>?');">
+  <button type="submit">Delete</button>
+</form>
+      </div>
+    <% }) %>
+
+  <% } %>
+</body>
+</html>

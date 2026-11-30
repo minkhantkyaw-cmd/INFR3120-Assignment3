@@ -1,0 +1,20 @@
+<h1><%= title %></h1>
+
+<form action="/movies/edit/<%= movie._id %>" method="POST">
+  <p>Title: <input type="text" name="title" value="<%= movie.title %>" required></p>
+  <p>Director: <input type="text" name="director" value="<%= movie.director %>"></p>
+  <p>Year: <input type="number" name="year" value="<%= movie.year %>"></p>
+  <p>Rating (1-5): <input type="number" name="rating" min="1" max="5" value="<%= movie.rating %>"></p>
+
+  <p>Genre:
+    <select name="genre">
+      <% ['Drama', 'Asian', 'Western', 'Horror', 'Comedy', 'Kids', 'Others'].forEach(function(g) { %>
+        <option <%= movie.genre === g ? 'selected' : '' %>><%= g %></option>
+      <% }) %>
+    </select>
+  </p>
+
+  <p>Watched? <input type="checkbox" name="finished" value="true" <%= movie.finished ? 'checked' : '' %>></p>
+
+  <button type="submit">Save Changes</button>
+</form>

@@ -1,0 +1,24 @@
+<h1><%= title %></h1>
+
+<form action="/movies/add" method="POST">
+  <p>Title: <input type="text" name="title" required></p>
+  <p>Director: <input type="text" name="director"></p>
+  <p>Year: <input type="number" name="year"></p>
+  <p>Rating (1-5): <input type="number" name="rating" min="1" max="5"></p>
+
+  <p>Genre:
+    <select name="genre">
+      <option>Drama</option>
+      <option>Asian</option>
+      <option>Western</option>
+      <option>Horror</option>
+      <option>Comedy</option>
+      <option>Kids</option>
+      <option>Others</option>
+    </select>
+  </p>
+
+  <p>Watched? <input type="checkbox" name="finished" value="true"></p>
+
+  <button type="submit">Add Movie</button>
+</form>
