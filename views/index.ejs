@@ -1,11 +1,19 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <title><%= title %></title>
-    <link rel='stylesheet' href='/stylesheets/style.css' />
-  </head>
-  <body>
-    <h1><%= title %></h1>
-    <p>Welcome to <%= title %></p>
-  </body>
-</html>
+<%- include('partials/header') %>
+
+<div class="splash">
+  <h1><i class="fa-solid fa-film"></i> Movie Watchlist</h1>
+  <p>Your Personal Movie Journal. List all the movies you want to watch and rate the ones you've seen!</p>
+
+  <a href="/movies" class="btn btn-warning">Browse Movies</a>
+  <a href="/movies/add" class="btn btn-outline-light">Add a Movie</a>
+</div>
+
+<h3 class="mt-5">Explore what you can do on our page!</h3>
+<ul>
+  <li><i class="fa-solid fa-plus"></i> Add movies to your list</li>
+  <li><i class="fa-solid fa-pen"></i> Edit details and ratings</li>
+  <li><i class="fa-solid fa-check"></i> Mark movies as watched</li>
+  <li><i class="fa-solid fa-trash"></i> Remove movies you don't want</li>
+</ul>
+
+<%- include('partials/footer') %>

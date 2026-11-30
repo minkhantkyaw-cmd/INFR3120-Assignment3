@@ -1,4 +1,7 @@
-<h1><%= title %></h1>
+<%- include('partials/header') %>
+
+<div class="form-card">
+  <h1><%= title %></h1>
 
 <form action="/movies/edit/<%= movie._id %>" method="POST">
   <p>Title: <input type="text" name="title" value="<%= movie.title %>" required></p>
@@ -18,3 +21,5 @@
 
   <button type="submit">Save Changes</button>
 </form>
+</div>
+<%- include('partials/footer') %>

@@ -1,4 +1,7 @@
-<h1><%= title %></h1>
+<%- include('partials/header') %>
+
+<div class="form-card">
+  <h1><%= title %></h1>
 
 <form action="/movies/add" method="POST">
   <p>Title: <input type="text" name="title" required></p>
@@ -22,3 +25,7 @@
 
   <button type="submit">Add Movie</button>
 </form>
+</div>
+
+
+<%- include('partials/footer') %>

@@ -1,8 +1,70 @@
-body {
-  padding: 50px;
-  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+/* Navbar */
+.site-nav {
+  background-color: #EB0D00;      /*adobe color; movie theater color scheme */
+  padding: 15px 30px;
+  display: flex;                
+  justify-content: space-between;   
+  align-items: center;
 }
 
-a {
-  color: #00B7FF;
+/* Site name left */
+.site-nav .logo {
+  color: #f5c518;                
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Links on the right */
+.site-nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+/* Turn links gold when hovered */
+.site-nav a:hover {
+  color: #f5c518;
+}
+
+/* Footer  */
+.site-footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  background-color: #332726;
+  color: white;
+}
+
+/* banner home page */
+.splash {
+  background-color: #1c1c1c;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  border-radius: 10px;
+}
+
+.splash h1 {
+  color: #f5c518;  
+}
+
+/* Bricolage Grotesque from google font */
+body {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  background-color: #F2EEAC;
+}
+
+/* Main page area */
+.main-content {
+  min-height: 600px;
+}
+
+/* form design*/
+.form-card {
+  background-color: white;
+  max-width: 500px;
+  margin: 30px auto;      /* centre it */
+  padding: 30px;
+  border-radius: 10px;
 }
