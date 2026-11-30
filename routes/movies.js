@@ -3,7 +3,7 @@
 
 var express = require('express');
 var router = express.Router();
-var movie = require('../models/Movie');      // movie model 
+var Movie = require('../models/Movies');      // movie model 
 
 // show all movies, newest first
 router.get('/', async function (req,res) {
